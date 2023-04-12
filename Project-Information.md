@@ -1,4 +1,3 @@
-# Project Information :bulb: :leaves: 
 Welcome to the Green Guardian project! In this section, you will find information about our project's purpose and its features. 
 
 ## Introduction
