@@ -55,18 +55,9 @@ Implement PC GUI commands. <mark>(Sprint 2)</mark>
 - **FR-22**: The system shall allow users to manually adjust the time frame during which the LED light is turned on - overriding the automatic mode.
 - **FR-23**: The system shall allow users to send a message/alert from a remote device to the terminal.
 
-### Note :notebook: 
+## Note :notebook: 
 The milestones and requirements listed above will be linked to their respective issues as they are created.
 
 ---
 
 Ready to take a break from our requirements? Head back to the [home page](home) for more information about Green Guardian.
-
-
-
-
-
-
-
-
-
