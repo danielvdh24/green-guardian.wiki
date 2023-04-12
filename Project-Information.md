@@ -66,3 +66,7 @@ Here are some additional details about the project, including constraints and as
 - GitLab - a version control system.
 - Git - a version control system.
 - Microsoft Paint - a tool used to create sketches, diagrams, and images.
+
+---
+
+Looking for more information on the Green Guardian project? Head back to the [home page](home)!
