@@ -35,6 +35,7 @@ Effective communication and organization are key components of any successful pr
 ## Process Management
 - We will focus on sharing the leadership to ensure impartiality on distributing tasks, and member workload. This will be accomplished through volunteering, or a random assignment of tasks.
 - Issues with certain tasks will lead to the reassignment of the task to another group member, with a description on why the original group member was not able to resolve the problem.
+- We keep a record of all our meetings on a [spreadsheet](https://docs.google.com/spreadsheets/d/1sP_ruZKWVxEe5piY_nzPu0WF_t4fQB2mHlpZoJJzP-I/edit?usp=sharing), which serves to briefly outline the purpose of the meeting and provide clarity on the outcomes.
 - Other decisions will be made by majority voting.
 
 # Team Communication :iphone: 
