@@ -49,7 +49,7 @@ Implement WIO TERMINAL state configuration. <mark>(Sprint 2)</mark>
 - **FR-19**: The system shall have a default configuration.
 - **FR-20**: The system shall retain its latest configuration.
 
-## Milestone 9
+### Milestone 9
 Implement PC GUI commands. <mark>(Sprint 2)</mark>
 - **FR-21**: The system shall allow the users to send commands to the system from an external device.
 - **FR-22**: The system shall allow users to manually adjust the time frame during which the LED light is turned on - overriding the automatic mode.
