@@ -36,7 +36,6 @@ Here are some additional details about the project, including constraints and as
 - We assume that we will adopt the adequate skills to develop our project.
 
 ### Stakeholders :handshake_tone2: 
-- Stakeholders
 - Teaching Assistants
 - University
 - Professors
