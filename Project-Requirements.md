@@ -1,66 +1,106 @@
-This page contains a list of functional (FR) and non-functional (NFR) requirements for Green Guardian, grouped by milestone. The milestones are listed below:
+This page contains a list of functional (FR) and non-functional (NFR) requirements for Green Guardian, grouped by milestone. The milestones, as well as each issue of a requirement, are listed below:
 
 ### Milestone 1 
 Implement WIO TERMINAL sensor data processing. <mark>(Sprint 1)</mark>
 
-- **FR-1**: The WIO terminal shall be able to receive sensor data from the GROVE Light Sensor.
-- **FR-2**: The WIO terminal shall be able to receive sensor data from the GROVE Moisture Sensor.
-- **FR-3**: The WIO terminal shall be able to receive sensor data from the GROVE Temperature Sensor.
-- **FR-4**: The WIO terminal shall be able to process sensor data from the GROVE Light Sensor.
-- **FR-5**: The WIO terminal shall be able to process sensor data from the GROVE Moisture Sensor.
-- **FR-6**: The WIO terminal shall be able to process sensor data from the GROVE Temperature Sensor.
+- **FR-1**: The system shall be able to receive sensor data from the GROVE Light, Moisture, and Temperature Sensors.
+
+  - #: Setup pin modes for GROVE components.
+  - #: Receive data from GROVE Light Sensor.
+  - #: Receive data from GROVE Moisture Sensor.
+  - #: Receive data from GROVE Temperature Sensor.
+
+- **FR-2**: The system shall be able to process sensor data from the GROVE sensors.
+
+   - #: Develop a data processing algorithm for the GROVE Light Sensor.
+   - #: Develop a data processing algorithm for the GROVE Moisture Sensor.
+   - #: Develop a data processing algorithm for the GROVE Temperature Sensor.
 
 ### Milestone 2
-Implement the integration of GROVE components. <mark>(Sprint 1)</mark>
-
-- **FR-7**: The system shall actuate the GROVE components.
-
-### Milestone 3
 Implement WIO TERMINAL GUI data display. <mark>(Sprint 1)</mark>
 
-- **FR-8**: The system shall allow users to see a summary of all sensor data on the WIO TERMINAL.
+- **FR-3**: The system shall allow users to see a summary of all sensor data on the WIO TERMINAL.
 
-### Milestone 4
+   - #: On the WIO terminal, create a panel for sensor data display.
+   - #: Implement a function to retrieve and store sensor data.
+   - #: Determine the format and layout of the sensor data summary.
+   - #: Provide error handling for unexpected or missing sensor data.
+
+### Milestone 3
 Implement WIO TERMINAL sensor data transmission. <mark>(Sprint 1)</mark>
 
-- **FR-9**: The WIO terminal shall be able to transmit the sensor data to the external PC.
+- **FR-4**: The WIO terminal shall be able to transmit the sensor data to the external PC.
 
-### Milestone 5
+   - #: Establish communication protocol between WIO terminal and PC.
+   - #: Implement data formatting for transmission to PC.
+   - #: Test data transmission between WIO terminal and PC.
+   - #: Develop error handling system for failed data transmission.
+   - #: Ensure data security during transmission. (undecided)
+
+### Milestone 4
 Implement PC GUI display of GROVE component sensory data <mark>(Sprint 1)</mark>
 
-FR-10: The system shall allow users to see a summary of all sensor data on the external PC.
-- **FR-10**: The system shall allow users to see a summary of all sensor data on the external PC.
-- **NFR-1**: The system shall display collected data in an organized form.
+- **FR-5**: The system shall allow users to see a summary of all sensor data on the external PC.
 
-### Milestone 6
+   - #: On the PC app, create a panel to visualize sensor data.
+   - #: Develop code to display sensor data in real-time.
+
+- **NFR-1**: The system shall display collected data in an organized manner.
+
+   - #: Ensure that the data is easily understandable and useful for users.
+
+### Milestone 5
 Implement system alerts and notifications. <mark>(Sprint 2)</mark>
 
-- **FR-11**: The system shall send alerts when water levels for a specific plant type are not within an optimal range.
-- **FR-12**: The system shall send alerts when a plant’s exposed light intensity levels are not within an optimal range for a specific plant type.
+- **FR-6**: The system shall send alerts when a sensor reading for a specific plant type is not within an optimal range.
+
+   - #: Develop a function to continuously monitor water levels for each plant type.
+   - #: Develop a mechanism that triggers sending alerts when moisture levels fall outside the optimal range for a specific plant type.
+   - #: Develop a mechanism that triggers sending alerts when light intensity levels fall outside the optimal range for a specific plant type.
+
 - **NFR-2**: The system shall produce clear and distinct notification/alert sounds.
 
-### Milestone 7
+   - #: Ensure that the alert alerts at appropriate times.
+
+
+### Milestone 6
 Implement user control over comprised plant types. <mark>(Sprint 2)</mark>
 
-- **FR-13**: The system shall allow users to define plant types. 
-- **FR-14**: The system shall allow users to remove plant types. 
-- **FR-15**: The system shall allow users to change plant types.
-- **FR-16**: The system shall operate differently based on the plant type.
+- **FR-7**: The system shall allow users to manage plant types.
+ 
+   - #: Implement a UI for defining a new plant type.
+   - #: Implement backend functionality for adding and saving a new plant type.
+   - #: Implement a UI for removing a plant type.
+   - #: Implement backend functionality for removing a plant type.
+   - #: Implement UI for changing a plant type.
+   - #: Implement backend functionality for changing a plant type.
 
-### Milestone 8
+- **FR-8**: The system shall operate differently based on the plant type.
+
+   - #: Determine optimal ranges for each plant type and update system to reflect those values.
+
+### Milestone 7
 Implement WIO TERMINAL state configuration. <mark>(Sprint 2)</mark>
 
-- **FR-17**: The system shall have a default configuration.
-- **FR-18**: The system shall retain its latest configuration.
-- **FR-19**: The system shall allow the user to set up the initial configuration of the plant caring system by specifying customizable parameters, including the type of plant.
+- **FR-9**: The system shall support configuration management.
 
-### Milestone 9
+   - #: Implement a configuration file for storing and retrieving system settings.
+   - #: Develop a configuration validation system to ensure that the entered data is valid and consistent.
+   - #: Implement a configuration change log to track modifications made to the system settings.
+   - #: Design a user interface for setting up the initial configuration of the plant caring system.
+
+### Milestone 8
 Implement PC GUI commands. <mark>(Sprint 2)</mark>
 
-- **FR-20**: The system shall allow the users to send commands to the system from an external device.
-- **FR-21**: The system shall allow users to manually adjust the time frame during which the LED light is turned on - overriding the automatic mode.
-- **FR-22**: The system shall allow users to send a message/alert from a remote device to the terminal.
+- **FR-10**: The system shall allow the users to send commands to the system from an external device.
 
+   - #: Implement a user interface for sending messages/alerts to the system.
+
+- **FR-11**: The system shall allow users to manually adjust the time frame during which the LED light is turned on - overriding the automatic adjustments.
+
+   - #: Implement a user interface for manual adjustment of system settings.
+   - #: Ensure that manual adjustments do not conflict with automatic system settings.
+   - #: Implement a logging system to track manual adjustments.
 
 ## Note :notebook: 
 The milestones and requirements listed above will be linked to their respective issues as they are created.
