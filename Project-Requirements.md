@@ -52,14 +52,15 @@ Implement WIO TERMINAL state configuration. <mark>(Sprint 2)</mark>
 
 - **FR-17**: The system shall have a default configuration.
 - **FR-18**: The system shall retain its latest configuration.
+- **FR-19**: The system shall allow the user to set up the initial configuration of the plant caring system by specifying customizable parameters, including the type of plant.
 
 ### Milestone 9
 Implement PC GUI commands. <mark>(Sprint 2)</mark>
 
-- **FR-19**: The system shall allow the users to send commands to the system from an external device.
-- **FR-20**: The system shall allow users to manually adjust the time frame during which the LED light is turned on - overriding the automatic mode.
-- **FR-21**: The system shall allow users to send a message/alert from a remote device to the terminal.
-- **FR-22**: The system shall allow the user to set up the initial configuration of the plant caring system by specifying customizable parameters, including the type of plant.
+- **FR-20**: The system shall allow the users to send commands to the system from an external device.
+- **FR-21**: The system shall allow users to manually adjust the time frame during which the LED light is turned on - overriding the automatic mode.
+- **FR-22**: The system shall allow users to send a message/alert from a remote device to the terminal.
+
 
 ## Note :notebook: 
 The milestones and requirements listed above will be linked to their respective issues as they are created.
