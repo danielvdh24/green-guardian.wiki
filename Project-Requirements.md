@@ -26,34 +26,40 @@ Implement WIO TERMINAL sensor data transmission. <mark>(Sprint 1)</mark>
 - **FR-9**: The WIO terminal shall be able to transmit the sensor data to the external PC.
 
 ### Milestone 5
-Implement PC GUI data display. <mark>(Sprint 1)</mark>
+Implement PC GUI display of GROVE component sensory data <mark>(Sprint 1)</mark>
 
+FR-10: The system shall allow users to see a summary of all sensor data on the external PC.
 - **FR-10**: The system shall allow users to see a summary of all sensor data on the external PC.
-- **NFR-11**: The system shall display collected data in an organized form.
+- **NFR-1**: The system shall display collected data in an organized form.
 
 ### Milestone 6
 Implement system alerts and notifications. <mark>(Sprint 2)</mark>
-- **FR-12**: The system shall send alerts when water levels for a specific plant type are not within an optimal range.
-- **FR-13**: The system shall send alerts when a plant’s exposed light intensity levels are not within an optimal range for a specific plant type.
-- **NFR-14**: The system shall produce clear and distinct notification/alert sounds.
+
+- **FR-11**: The system shall send alerts when water levels for a specific plant type are not within an optimal range.
+- **FR-12**: The system shall send alerts when a plant’s exposed light intensity levels are not within an optimal range for a specific plant type.
+- **NFR-2**: The system shall produce clear and distinct notification/alert sounds.
 
 ### Milestone 7
 Implement user control over comprised plant types. <mark>(Sprint 2)</mark>
-- **FR-15**: The system shall allow users to define plant types. 
-- **FR-16**: The system shall allow users to remove plant types. 
-- **FR-17**: The system shall allow users to change plant types.
-- **FR-18**: The system shall operate differently based on the plant type.
+
+- **FR-13**: The system shall allow users to define plant types. 
+- **FR-14**: The system shall allow users to remove plant types. 
+- **FR-15**: The system shall allow users to change plant types.
+- **FR-16**: The system shall operate differently based on the plant type.
 
 ### Milestone 8
 Implement WIO TERMINAL state configuration. <mark>(Sprint 2)</mark>
-- **FR-19**: The system shall have a default configuration.
-- **FR-20**: The system shall retain its latest configuration.
+
+- **FR-17**: The system shall have a default configuration.
+- **FR-18**: The system shall retain its latest configuration.
 
 ### Milestone 9
 Implement PC GUI commands. <mark>(Sprint 2)</mark>
-- **FR-21**: The system shall allow the users to send commands to the system from an external device.
-- **FR-22**: The system shall allow users to manually adjust the time frame during which the LED light is turned on - overriding the automatic mode.
-- **FR-23**: The system shall allow users to send a message/alert from a remote device to the terminal.
+
+- **FR-19**: The system shall allow the users to send commands to the system from an external device.
+- **FR-20**: The system shall allow users to manually adjust the time frame during which the LED light is turned on - overriding the automatic mode.
+- **FR-21**: The system shall allow users to send a message/alert from a remote device to the terminal.
+- **FR-22**: The system shall allow the user to set up the initial configuration of the plant caring system by specifying customizable parameters, including the type of plant.
 
 ## Note :notebook: 
 The milestones and requirements listed above will be linked to their respective issues as they are created.
