@@ -8,6 +8,6 @@ Browse our pages below to explore our documentation and learn more about our pro
 - [System Diagram and Sketch](System Diagram)
 - more to be added.
 
-## Early Project Proposal Video
+### Early Project Proposal Video
 Check out this [video](https://drive.google.com/file/d/1FyTWJNqelGO0nZO_L4EfKgxtRh6gIqLZ/view?usp=sharing) we made during the early stages of the Green Guardian project! In this video, we discuss our initial project proposal and our vision for the plant health monitoring system. We also share some of our early sketches and brainstorming ideas. Watch the video to learn more about how Green Guardian came to be!
 
