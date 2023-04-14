@@ -1,20 +1,20 @@
 This page contains a list of functional (FR) and non-functional (NFR) requirements for Green Guardian, grouped by milestone. The milestones, as well as each issue of a requirement, are listed below:
 
-### Milestone 1 
+### [Milestone 1](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/milestones/1#tab-issues)
 Implement WIO TERMINAL sensor data processing. <mark>(Sprint 1)</mark>
 
 - **FR-1**: The system shall be able to receive sensor data from the GROVE Light, Moisture, and Temperature Sensors.
 
-  - #: Setup pin modes for GROVE components.
-  - #: Receive data from GROVE Light Sensor.
-  - #: Receive data from GROVE Moisture Sensor.
-  - #: Receive data from GROVE Temperature Sensor.
+  - #2 : Setup pin modes for GROVE components.
+  - #3 : Receive data from GROVE Light Sensor.
+  - #4 : Receive data from GROVE Moisture Sensor.
+  - #5 : Receive data from GROVE Temperature Sensor.
 
 - **FR-2**: The system shall be able to process sensor data from the GROVE sensors.
 
-   - #: Develop a data processing algorithm for the GROVE Light Sensor.
-   - #: Develop a data processing algorithm for the GROVE Moisture Sensor.
-   - #: Develop a data processing algorithm for the GROVE Temperature Sensor.
+   - #6 : Develop a data processing algorithm for the GROVE Light Sensor.
+   - #7 : Develop a data processing algorithm for the GROVE Moisture Sensor.
+   - #8 : Develop a data processing algorithm for the GROVE Temperature Sensor.
 
 ### Milestone 2
 Implement WIO TERMINAL GUI data display. <mark>(Sprint 1)</mark>
