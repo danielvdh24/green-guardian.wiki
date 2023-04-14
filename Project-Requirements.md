@@ -26,28 +26,28 @@ Implement WIO TERMINAL GUI data display. <mark>(Sprint 1)</mark>
    - #11 : Determine the format and layout of the sensor data summary.
    - #12 : Provide error handling for unexpected or missing sensor data.
 
-### Milestone 3
+### [Milestone 3](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/milestones/3#tab-issues)
 Implement WIO TERMINAL sensor data transmission. <mark>(Sprint 1)</mark>
 
 - **FR-4**: The WIO terminal shall be able to transmit the sensor data to the external PC.
 
-   - #: Establish communication protocol between WIO terminal and PC.
-   - #: Implement data formatting for transmission to PC.
-   - #: Test data transmission between WIO terminal and PC.
-   - #: Develop error handling system for failed data transmission.
-   - #: Ensure data security during transmission. (undecided)
+   - #13 : Establish communication protocol between WIO terminal and PC.
+   - #14 : Implement data formatting for transmission to PC.
+   - #15 : Test data transmission between WIO terminal and PC.
+   - #16 : Develop error handling system for failed data transmission.
+   - ~~Ensure data security during transmission.~~
 
-### Milestone 4
+### [Milestone 4](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/milestones/4#tab-issues)
 Implement PC GUI display of GROVE component sensory data <mark>(Sprint 1)</mark>
 
 - **FR-5**: The system shall allow users to see a summary of all sensor data on the external PC.
 
-   - #: On the PC app, create a panel to visualize sensor data.
-   - #: Develop code to display sensor data in real-time.
+   - #17 : On the PC app, create a panel to visualize sensor data.
+   - #18 : Develop code to display sensor data in real-time.
 
 - **NFR-1**: The system shall display collected data in an organized manner.
 
-   - #: Ensure that the data is easily understandable and useful for users.
+   - #19 : Ensure that the data is easily understandable and useful for users.
 
 ### Milestone 5
 Implement system alerts and notifications. <mark>(Sprint 2)</mark>
