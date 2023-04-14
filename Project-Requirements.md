@@ -16,15 +16,15 @@ Implement WIO TERMINAL sensor data processing. <mark>(Sprint 1)</mark>
    - #7 : Develop a data processing algorithm for the GROVE Moisture Sensor.
    - #8 : Develop a data processing algorithm for the GROVE Temperature Sensor.
 
-### Milestone 2
+### [Milestone 2](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/milestones/2#tab-issues)
 Implement WIO TERMINAL GUI data display. <mark>(Sprint 1)</mark>
 
 - **FR-3**: The system shall allow users to see a summary of all sensor data on the WIO TERMINAL.
 
-   - #: On the WIO terminal, create a panel for sensor data display.
-   - #: Implement a function to retrieve and store sensor data.
-   - #: Determine the format and layout of the sensor data summary.
-   - #: Provide error handling for unexpected or missing sensor data.
+   - #9 : On the WIO terminal, create a panel for sensor data display.
+   - #10 : Implement a function to retrieve and store sensor data.
+   - #11 : Determine the format and layout of the sensor data summary.
+   - #12 : Provide error handling for unexpected or missing sensor data.
 
 ### Milestone 3
 Implement WIO TERMINAL sensor data transmission. <mark>(Sprint 1)</mark>
