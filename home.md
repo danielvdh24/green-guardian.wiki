@@ -4,8 +4,9 @@ Browse our pages below to explore our documentation and learn more about our pro
 
 - [Project Information](Project Information)
 - [Project Requirements](Project Requirements)
-- [Team Information](Team Information)
+- [Sprint #1 Delivery](Sprint #1 Delivery)
 - [System Diagram and Sketch](System Diagram)
+- [Team Information](Team Information)
 - more to be added.
 
 ### Early Project Proposal Video
