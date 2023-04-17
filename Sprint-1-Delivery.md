@@ -18,4 +18,4 @@ Link to a max 1-minute video demo of your application (can be printing, or just 
 
 ---
 
-Check out our [Sprint #2 Delivery](Sprint #2 Delivery) or go back to the [home page](home)!
+Check out our [Sprint 2 Delivery](Sprint 2 Delivery) or go back to the [home page](home)!
