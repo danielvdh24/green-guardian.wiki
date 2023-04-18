@@ -3,16 +3,16 @@ This page contains a list of functional (FR) and non-functional (NFR) requiremen
 ### [Milestone 1](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/milestones/1#tab-issues)
 Implement WIO TERMINAL sensor data processing. <mark>(Sprint 1)</mark>
 
-- **FR-1**: The system shall be able to receive sensor data from the GROVE Light, Moisture, and Temperature Sensors.
+- **FR-1**: The system shall be able to receive sensor data from the seeed built-in light sensor, GROVE Moisture sensor and GROVE Temperature Sensor.
 
   - #2 : Setup pin modes for GROVE components.
-  - #3 : Receive data from GROVE Light Sensor.
+  - #3 : Receive data from Seeed Built-in Light Sensor.
   - #4 : Receive data from GROVE Moisture Sensor.
   - #5 : Receive data from GROVE Temperature Sensor.
 
-- **FR-2**: The system shall be able to process sensor data from the GROVE sensors.
+- **FR-2**: The system shall be able to process sensor data.
 
-   - #6 : Develop a data processing algorithm for the GROVE Light Sensor.
+   - #6 : Develop a data processing algorithm for the Seeed Built-in Light Sensor.
    - #7 : Develop a data processing algorithm for the GROVE Moisture Sensor.
    - #8 : Develop a data processing algorithm for the GROVE Temperature Sensor.
 
