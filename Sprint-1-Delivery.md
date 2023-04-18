@@ -1,7 +1,7 @@
 This page outlines the deliverables for the first sprint of the project.
 
 ## Scope
-Our scope for the first sprint included a mix of  focused on backend development as we deemed it a higher priority than GUI design. The team tackled a range of requirements and issues related to data management, processing, and transmission. Here's a link to the GitLab label [sprint-1](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/issues/?sort=created_date&state=all&label_name%5B%5D=sprint1&first_page_size=20).
+Our scope for the first sprint ------- on backend development as we deemed it a higher priority than GUI design. The team tackled a range of requirements and issues related to data management, processing, and transmission. Here's a link to the GitLab label [sprint-1](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/issues/?sort=created_date&state=all&label_name%5B%5D=sprint1&first_page_size=20).
 
 ## Challenges and Lessons Learned
 **To be added.**
