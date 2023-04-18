@@ -6,13 +6,13 @@ Implement WIO TERMINAL sensor data processing. <mark>(Sprint 1)</mark>
 - **FR-1**: The system shall be able to receive sensor data from the seeed built-in light sensor, GROVE Moisture sensor and GROVE Temperature Sensor.
 
   - #2 : Setup pin modes for GROVE components.
-  - #3 : Receive data from Seeed Built-in Light Sensor.
+  - #3 : Receive data from ~~GROVE Light Sensor~~ Seeed built-in light sensor
   - #4 : Receive data from GROVE Moisture Sensor.
   - #5 : Receive data from GROVE Temperature Sensor.
 
 - **FR-2**: The system shall be able to process sensor data.
 
-   - #6 : Develop a data processing algorithm for the Seeed Built-in Light Sensor.
+   - #6 : Develop a data processing algorithm for the ~~GROVE Light Sensor~~ Seeed built-in light sensor
    - #7 : Develop a data processing algorithm for the GROVE Moisture Sensor.
    - #8 : Develop a data processing algorithm for the GROVE Temperature Sensor.
 
