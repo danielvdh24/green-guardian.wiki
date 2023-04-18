@@ -12,7 +12,7 @@ Our plant health monitoring system consists of several key components that work 
 # System Diagram :pencil2: 
 Below is a visual representation of our plant health monitoring system, Green Guardian.
 
-![greenguardian_system](uploads/4f4eac5db63942d3c01ccbff86659e4a/plant_system.jpg)
+![greenguardian_system](uploads/a6ed6575c9710f5bd8779a50e680faed/greenguardian_system.jpg)
 
 We hope this diagram gives you a better understanding of how our system works!
 
