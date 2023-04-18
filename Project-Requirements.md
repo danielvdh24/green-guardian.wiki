@@ -35,7 +35,6 @@ Implement WIO TERMINAL sensor data transmission. <mark>(Sprint 1)</mark>
    - #14 : Implement data formatting for transmission to PC.
    - #15 : Test data transmission between WIO terminal and PC.
    - #16 : Develop error handling system for failed data transmission.
-   - ~~Ensure data security during transmission.~~
 
 ### [Milestone 4](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/milestones/4#tab-issues)
 Implement PC GUI display of GROVE component sensory data <mark>(Sprint 1)</mark>
@@ -104,6 +103,12 @@ Implement PC GUI commands. <mark>(Sprint 2)</mark>
 
 ## Note :notebook: 
 The milestones and requirements listed above will be linked to their respective issues as they are created.
+
+Other issues are listed here:
+- #20: Change light sensor pin mode configuration
+   - This was a change to the source code that we had to make since the GROVE Light Sensor was not working as intended. It's values were inaccurate and the output occasionally got bigger even in complete darkness. We are now using the Arduino Seeed Terminal's built-in light sensor itself.
+   - The affected issues are #3, #6.
+- #21: Rework GitLab project templates
 
 ---
 
