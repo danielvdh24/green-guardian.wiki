@@ -109,7 +109,7 @@ Other issues are listed here:
    - This was a change to the source code that we had to make since the GROVE Light Sensor was not working as intended. It's values were inaccurate and the output occasionally got bigger even in complete darkness. We are now using the Arduino Seeed Terminal's built-in light sensor itself.
    - The affected issues are #3, #6.
 - #21: Rework GitLab project templates
-
+   - The templates for bugs and requirements on GitLab were not ideal for our team, as they did not include all the necessary fields or included fields that was not relevant. As a result, we decided to rework the templates for our team to track and manage issues more effectively.
 ---
 
 Ready to take a break from our requirements? Head back to the [home page](home) for more information about Green Guardian.
