@@ -8,19 +8,19 @@ Here's a list of issues that were designated to completed during [sprint-1](http
 
 ## Challenges and Lessons Learned
 
-### Challanges:
-1. Equipping ourselves with sufficient JavaFX knowledge i.e internalizing the material and keeping up with the quantity of information.
+### Challenges:
+1. Equipping ourselves with sufficient JavaFX knowledge i.e. internalizing the material and keeping up with the quantity of information.
 2. Figuring out how to effectively and efficiently synchronize different working IDEs' in regards to file and package management.
 3. Working with the continuous integration aspect, not yet fully figured it out.
 4. Learning the JavaFX scenebuilder properly.
-5. Finding interoperable libraries for the wifi setup and mqtt connection. Figuring out the necessary classes and functions to be used to satisfy our needs. 
+5. Finding interoperable libraries for the Wi-Fi setup and MQTT connection. Figuring out the necessary classes and functions to be used to satisfy our needs. 
 6. Calibration of sensors data values.
 7. Hard to focus on the scope of the project, harder to define the scope of the project without sufficient or ongoing continuous changes in feature requirements, workflow and technical requirements. 
 
 ### Lessons Learned:
 The development and collaboration efforts is harder than initially thought. We adjusted our views on the difficulty of keeping synchronization intact between the group's members and began more actively to address the project issues among each other.
 
-## Learning Outcomes (about Concepts)
+## Learning Outcomes
 
 Concepts learned: 
 
@@ -34,8 +34,7 @@ Concepts learned:
 8. Better understanding the architecture of a micro controller.
 
 ## Video Demo
-**To be added.**
-Link to a max 1-minute video demo of your application (can be printing, or just showing that data is being sent). Should be a simple video, no need to be fancy, or edit it!
+Light sensor [testing](https://drive.google.com/file/d/1xmnMAzCjSe2nEfJxAOtpYo_CAo7d2zHC/view?usp=sharing)
 
 ---
 
