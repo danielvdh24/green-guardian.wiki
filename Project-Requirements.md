@@ -63,7 +63,7 @@ Implement system alerts and notifications. <mark>(Sprint 2)</mark>
 
 
 ### Milestone 6
-Implement user control over comprised plant types. <mark>(Sprint 2)</mark>
+Implement user control over comprised plant types. <mark>(Sprint 3)</mark>
 
 - **FR-7**: The system shall allow users to manage plant types.
  
@@ -79,7 +79,7 @@ Implement user control over comprised plant types. <mark>(Sprint 2)</mark>
    - #: Determine optimal ranges for each plant type and update system to reflect those values.
 
 ### Milestone 7
-Implement WIO TERMINAL state configuration. <mark>(Sprint 2)</mark>
+Implement WIO TERMINAL state configuration. <mark>(Sprint 3)</mark>
 
 - **FR-9**: The system shall support configuration management.
 
@@ -89,7 +89,7 @@ Implement WIO TERMINAL state configuration. <mark>(Sprint 2)</mark>
    - #: Design a user interface for setting up the initial configuration of the plant caring system.
 
 ### Milestone 8
-Implement PC GUI commands. <mark>(Sprint 2)</mark>
+Implement PC GUI commands. <mark>(Sprint 3)</mark>
 
 - **FR-10**: The system shall allow the users to send commands to the system from an external device.
 
