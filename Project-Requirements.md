@@ -48,18 +48,18 @@ Implement PC GUI display of GROVE component sensory data <mark>(~~Sprint 1~~ Spr
 
    - #19 : Ensure that the data is easily understandable and useful for users.
 
-### Milestone 5
+### [Milestone 5](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/milestones/5#tab-issues)
 Implement system alerts and notifications. <mark>(Sprint 2)</mark>
 
 - **FR-6**: The system shall send alerts when a sensor reading for a specific plant type is not within an optimal range.
 
-   - #: Develop a function to continuously monitor water levels for each plant type.
-   - #: Develop a mechanism that triggers sending alerts when moisture levels fall outside the optimal range for a specific plant type.
-   - #: Develop a mechanism that triggers sending alerts when light intensity levels fall outside the optimal range for a specific plant type.
+   - #22 : Develop a function to continuously monitor water levels for each plant type.
+   - #23 : Develop a mechanism that triggers sending alerts when moisture levels fall outside the optimal range for a specific plant type.
+   - #24 : Develop a mechanism that triggers sending alerts when light intensity levels fall outside the optimal range for a specific plant type.
 
 - **NFR-2**: The system shall produce clear and distinct notification/alert sounds.
 
-   - #: Ensure that the alert alerts at appropriate times.
+   - #25 : Ensure that the alert alerts at appropriate times.
 
 
 ### Milestone 6
