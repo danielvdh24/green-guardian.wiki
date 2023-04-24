@@ -34,7 +34,8 @@ Concepts learned:
 8. Better understanding the architecture of a micro controller.
 
 ## Video Demo
-Light sensor [testing](https://drive.google.com/file/d/1xmnMAzCjSe2nEfJxAOtpYo_CAo7d2zHC/view?usp=sharing)
+- Light sensor [testing](https://drive.google.com/file/d/1xmnMAzCjSe2nEfJxAOtpYo_CAo7d2zHC/view?usp=sharing)
+- [Presentation](https://docs.google.com/presentation/d/1qBWXxfoAxFhzaUNpUv1wI8G3e9Ja2PhA9fiCq8KCZN4/edit?usp=sharing)
 
 ---
 
