@@ -27,7 +27,7 @@ Implement WIO TERMINAL GUI data display. <mark>(Sprint 1)</mark>
    - #12 : Provide error handling for unexpected or missing sensor data.
 
 ### [Milestone 3](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/milestones/3#tab-issues)
-Implement WIO TERMINAL sensor data transmission. <mark>(Sprint 1 EDIT: -> Sprint 2)</mark>
+Implement WIO TERMINAL sensor data transmission. <mark>(~~Sprint 1~~ Sprint 2)</mark>
 
 - **FR-4**: The WIO terminal shall be able to transmit the sensor data to the external PC.
 
@@ -37,7 +37,7 @@ Implement WIO TERMINAL sensor data transmission. <mark>(Sprint 1 EDIT: -> Sprint
    - #16 : Develop error handling system for failed data transmission.
 
 ### [Milestone 4](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/milestones/4#tab-issues)
-Implement PC GUI display of GROVE component sensory data <mark>(Sprint 1 EDIT: -> Sprint 2)</mark>
+Implement PC GUI display of GROVE component sensory data <mark>(~~Sprint 1~~ Sprint 2)</mark>
 
 - **FR-5**: The system shall allow users to see a summary of all sensor data on the external PC.
 
