@@ -48,22 +48,22 @@ Implement PC GUI display of GROVE component sensory data <mark>(~~Sprint 1~~ Spr
 
    - #19 : Ensure that the data is easily understandable and useful for users.
 
-### [Milestone 5](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/milestones/5#tab-issues)
+### Milestone 5
 Implement system alerts and notifications. <mark>(Sprint 2)</mark>
 
 - **FR-6**: The system shall send alerts when a sensor reading for a specific plant type is not within an optimal range.
 
-   - #22 : Develop a function to continuously monitor water levels for each plant type.
-   - #23 : Develop a mechanism that triggers sending alerts when moisture levels fall outside the optimal range for a specific plant type.
-   - #24 : Develop a mechanism that triggers sending alerts when light intensity levels fall outside the optimal range for a specific plant type.
+   - #: Develop a function to continuously monitor water levels for each plant type.
+   - #: Develop a mechanism that triggers sending alerts when moisture levels fall outside the optimal range for a specific plant type.
+   - #: Develop a mechanism that triggers sending alerts when light intensity levels fall outside the optimal range for a specific plant type.
 
 - **NFR-2**: The system shall produce clear and distinct notification/alert sounds.
 
-   - #25 : Ensure that the alert alerts at appropriate times.
+   - #: Ensure that the alert alerts at appropriate times.
 
 
 ### Milestone 6
-Implement user control over comprised plant types. <mark>(Sprint 3)</mark>
+Implement user control over comprised plant types. <mark>(Sprint 2 EDIT: ->)</mark>
 
 - **FR-7**: The system shall allow users to manage plant types.
  
@@ -79,7 +79,7 @@ Implement user control over comprised plant types. <mark>(Sprint 3)</mark>
    - #: Determine optimal ranges for each plant type and update system to reflect those values.
 
 ### Milestone 7
-Implement WIO TERMINAL state configuration. <mark>(Sprint 3)</mark>
+Implement WIO TERMINAL state configuration. <mark>(Sprint 2)</mark>
 
 - **FR-9**: The system shall support configuration management.
 
@@ -89,17 +89,34 @@ Implement WIO TERMINAL state configuration. <mark>(Sprint 3)</mark>
    - #: Design a user interface for setting up the initial configuration of the plant caring system.
 
 ### Milestone 8
-Implement PC GUI commands. <mark>(Sprint 3)</mark>
+Implement PC GUI commands. <mark>(Sprint 2)</mark>
 
 - **FR-10**: The system shall allow the users to send commands to the system from an external device.
 
    - #: Implement a user interface for sending messages/alerts to the system.
 
-- **FR-11**: The system shall allow users to manually adjust the time frame during which the LED light is turned on - overriding the automatic adjustments.
+- **FR-11**: The system shall allow users to switch between automatic mode and manual mode for the lightness of the led light.
 
-   - #: Implement a user interface for manual adjustment of system settings.
-   - #: Ensure that manual adjustments do not conflict with automatic system settings.
-   - #: Implement a logging system to track manual adjustments.
+   - #: Implement a user interface that can display options for a user to switch between automatic and 
+        manual mode.
+   - #: Implement logic that allows a user to switch between automatic and manual 
+        mode.
+
+- **FR-12**: The system shall allow users to manually turn on/off the light bulb led light in manual mode.
+
+   - #: Implement a user interface that can display options for manual adjustment of on/off state for the 
+        light bulb led light.
+   - #: Implement logic that allows a user to manually adjust the on/off state for the light bulb led 
+        light.
+
+- **FR-13**: The system shall allow users in manual mode to set an on/off time schedule for when light is to be 
+turned on.
+
+   - #: Implement a user interface that can display options for setting a on/off time schedule for the on- 
+        state of the light bulb led light.
+   - #: Implement logic that allows a user to set a on/off time schedule for the on- 
+        state of the light bulb led light.
+
 
 ## Note :notebook: 
 The milestones and requirements listed above will be linked to their respective issues as they are created.
