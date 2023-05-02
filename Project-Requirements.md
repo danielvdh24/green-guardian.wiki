@@ -53,13 +53,13 @@ Implement system alerts and notifications. <mark>(Sprint 2)</mark>
 
 - **FR-6**: The system shall send alerts when a sensor reading for a specific plant type is not within an optimal range.
 
-   - #: Develop a function to continuously monitor water levels for each plant type.
-   - #: Develop a mechanism that triggers sending alerts when moisture levels fall outside the optimal range for a specific plant type.
-   - #: Develop a mechanism that triggers sending alerts when light intensity levels fall outside the optimal range for a specific plant type.
+   - #22 : Develop a function to continuously monitor water levels for each plant type.
+   - #23 : Develop a mechanism that triggers sending alerts when moisture levels fall outside the optimal range for a specific plant type.
+   - #24 : Develop a mechanism that triggers sending alerts when light intensity levels fall outside the optimal range for a specific plant type.
 
 - **NFR-2**: The system shall produce clear and distinct notification/alert sounds.
 
-   - #: Ensure that the alert alerts at appropriate times.
+   - #25 : Ensure that the alert alerts at appropriate times.
 
 
 ### Milestone 6
