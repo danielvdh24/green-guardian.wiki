@@ -48,7 +48,7 @@ Implement PC GUI display of GROVE component sensory data <mark>(~~Sprint 1~~ Spr
 
    - #19 : Ensure that the data is easily understandable and useful for users.
 
-### Milestone 5
+### [Milestone 5](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/milestones/5#tab-issues)
 Implement system alerts and notifications. <mark>(Sprint 2)</mark>
 
 - **FR-6**: The system shall send alerts when a sensor reading for a specific plant type is not within an optimal range.
