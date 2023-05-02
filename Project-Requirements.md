@@ -61,7 +61,7 @@ Implement system alerts and notifications. <mark>(Sprint 2)</mark>
 
 - **NFR-2**: The system shall produce clear and distinct notification/alert sounds.
 
-   - #: Ensure that various alert signals are distinguishable from one another and recognizable by plant caretakers.
+   - #25: Ensure that various alert signals are distinguishable from one another and recognizable by plant caretakers.
 
 ### Milestone 6
 Implement WIO TERMINAL GUI display for WiFi and MQTT broker connectivity. <mark>(Sprint 2)</mark>
