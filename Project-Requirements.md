@@ -57,6 +57,8 @@ Implement system alerts and notifications. <mark>(Sprint 2)</mark>
    - #: Develop a mechanism that triggers sending alerts when moisture levels fall outside the optimal range for a specific plant type.
    - #: Develop a mechanism that triggers sending alerts when light intensity levels fall outside the optimal range for a specific plant type.
 
+- **FR-**: TBA
+
 - **NFR-2**: The system shall produce clear and distinct notification/alert sounds.
 
    - #: Ensure that various alert signals are distinguishable from one another and recognizable by plant caretakers.
@@ -64,24 +66,23 @@ Implement system alerts and notifications. <mark>(Sprint 2)</mark>
 ### Milestone 6
 Implement WIO TERMINAL GUI display for WiFi and MQTT broker connectivity. <mark>(Sprint 2)</mark>
 
-- **FR-7*: The system shall allow users to see WiFi connectivity process on the WIO terminal.
+- **FR-**: The system shall allow users to see WiFi connectivity process on the WIO terminal.
 
    - #: Create a "establishing WiFi connectivity" display on the WIO GUI.
    - #: Create a WiFi connectivity failure and success display the WIO GUI.
 
-- **NFR-3
+- **NFR-**
 
    - #: Clearly inform user of potential WiFi connectivity issues and solutions.
 
-- **FR-8**: The system shall allow users to see MQTT broker connectivity process on the WIO terminal.
+- **FR-**: The system shall allow users to see MQTT broker connectivity process on the WIO terminal.
 
    - #: Create a "MQTT broker connection processing" display on the WIO GUI.
    - #: Create a MQTT broker connectivity failure and success display the WIO GUI.
 
-- **NFR-4
+- **NFR-**
 
    - #: Clearly inform user of potential MQTT broker connectivity issues and solutions.
-
 
 ### Milestone
 Implement user control over comprised plant types. <mark>(~~Sprint 2~~ Sprint 3)</mark>
