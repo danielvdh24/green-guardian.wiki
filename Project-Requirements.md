@@ -53,9 +53,9 @@ Implement system alerts and notifications. <mark>(Sprint 2)</mark>
 
 - **FR-6**: The system shall send alerts when a sensor reading for a specific plant type is not within an optimal range.
 
-   - #22: Create a function to instantiate and initialize plant objects. 
-   - #23: Develop a mechanism that triggers sending alerts when moisture levels fall outside the optimal range for a specific plant type.
-   - #24: Develop a mechanism that triggers sending alerts when light intensity levels fall outside the optimal range for a specific plant type.
+   - #: Create a function to instantiate and initialize plant objects. 
+   - #: Develop a mechanism that triggers sending alerts when moisture levels fall outside the optimal range for a specific plant type.
+   - #: Develop a mechanism that triggers sending alerts when light intensity levels fall outside the optimal range for a specific plant type.
 
 ### Milestone 6
 Implement user control over comprised plant types. <mark>(~~Sprint 2~~ Sprint 3)</mark>
