@@ -57,10 +57,36 @@ Implement system alerts and notifications. <mark>(Sprint 2)</mark>
    - #: Develop a mechanism that triggers sending alerts when moisture levels fall outside the optimal range for a specific plant type.
    - #: Develop a mechanism that triggers sending alerts when light intensity levels fall outside the optimal range for a specific plant type.
 
+- **NFR-2**: The system shall produce clear and distinct notification/alert sounds.
+
+   - #: Ensure that various alert signals are distinguishable from one another and recognizable by plant caretakers.
+
 ### Milestone 6
+Implement WIO TERMINAL GUI display for WiFi and MQTT broker connectivity. <mark>(Sprint 2)</mark>
+
+- **FR-7*: The system shall allow users to see WiFi connectivity process on the WIO terminal.
+
+   - #: Create a "establishing WiFi connectivity" display on the WIO GUI.
+   - #: Create a WiFi connectivity failure and success display the WIO GUI.
+
+- **NFR-3
+
+   - #: Clearly inform user of potential WiFi connectivity issues and solutions.
+
+- **FR-8**: The system shall allow users to see MQTT broker connectivity process on the WIO terminal.
+
+   - #: Create a "MQTT broker connection processing" display on the WIO GUI.
+   - #: Create a MQTT broker connectivity failure and success display the WIO GUI.
+
+- **NFR-4
+
+   - #: Clearly inform user of potential MQTT broker connectivity issues and solutions.
+
+
+### Milestone
 Implement user control over comprised plant types. <mark>(~~Sprint 2~~ Sprint 3)</mark>
 
-- **FR-7**: The system shall allow users to manage plant types.
+- **FR-**: The system shall allow users to manage plant types.
  
    - #: Implement a UI for defining a new plant type.
    - #: Implement backend functionality for adding and saving a new plant type.
@@ -69,42 +95,42 @@ Implement user control over comprised plant types. <mark>(~~Sprint 2~~ Sprint 3)
    - #: Implement UI for changing a plant type.
    - #: Implement backend functionality for changing a plant type.
 
-- **FR-8**: The system shall operate differently based on the plant type.
+- **FR-**: The system shall operate differently based on the plant type.
 
    - #: Determine optimal ranges for each plant type and update system to reflect those values.
 
-### Milestone 7
+### Milestone
 Implement WIO TERMINAL state configuration. <mark>(Sprint 3)</mark>
 
-- **FR-9**: The system shall support configuration management.
+- **FR-**: The system shall support configuration management.
 
    - #: Implement a configuration file for storing and retrieving system settings.
    - #: Develop a configuration validation system to ensure that the entered data is valid and consistent.
    - #: Implement a configuration change log to track modifications made to the system settings.
    - #: Design a user interface for setting up the initial configuration of the plant caring system.
 
-### Milestone 8
+### Milestone
 Implement PC GUI commands. <mark>(Sprint 3)</mark>
 
-- **FR-10**: The system shall allow the users to send commands to the system from an external device.
+- **FR-1**: The system shall allow the users to send commands to the system from an external device.
 
    - #: Implement a user interface for sending messages/alerts to the system.
 
-- **FR-11**: The system shall allow users to switch between automatic mode and manual mode for the lightness of the led light.
+- **FR-**: The system shall allow users to switch between automatic mode and manual mode for the lightness of the led light.
 
    - #: Implement a user interface that can display options for a user to switch between automatic and 
         manual mode.
    - #: Implement logic that allows a user to switch between automatic and manual 
         mode.
 
-- **FR-12**: The system shall allow users to manually turn on/off the light bulb led light in manual mode.
+- **FR-**: The system shall allow users to manually turn on/off the light bulb led light in manual mode.
 
    - #: Implement a user interface that can display options for manual adjustment of on/off state for the 
         light bulb led light.
    - #: Implement logic that allows a user to manually adjust the on/off state for the light bulb led 
         light.
 
-- **FR-13**: The system shall allow users in manual mode to set an on/off time schedule for when light is to be 
+- **FR-**: The system shall allow users in manual mode to set an on/off time schedule for when light is to be 
 turned on.
 
    - #: Implement a user interface that can display options for setting a on/off time schedule for the on- 
