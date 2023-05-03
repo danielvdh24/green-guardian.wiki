@@ -84,7 +84,15 @@ Implement WIO TERMINAL GUI display for WiFi and MQTT broker connectivity. <mark>
 
    - #: Create GUI display text that informs users of potential MQTT broker connectivity issues and solutions.
 
-### Milestone
+### Milestone 
+Implement GUI starting screen on the WIO terminal. <mark>(Sprint 2)</mark>
+
+- **FR-9**: The system shall display a unique interactable screen on launch.
+
+   - #: Create a startup screen that loads on bootup.
+   - #: Implement functionality for two buttons, online and offline.
+
+### Milestone 
 Implement user control over comprised plant types. <mark>(~~Sprint 2~~ Sprint 3)</mark>
 
 - **FR-**: The system shall allow users to manage plant types.
