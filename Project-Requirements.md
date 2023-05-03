@@ -63,7 +63,7 @@ Implement system alerts and notifications. <mark>(Sprint 2)</mark>
 
    - #25: Create distinguishable and recognizable alerts.
 
-### Milestone 6
+### [Milestone 6](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/milestones/6#tab-issues)
 Implement WIO TERMINAL GUI display for WiFi and MQTT broker connectivity. <mark>(Sprint 2)</mark>
 
 - **FR-7**: The system shall allow users to see WiFi connectivity process on the WIO terminal.
@@ -84,7 +84,7 @@ Implement WIO TERMINAL GUI display for WiFi and MQTT broker connectivity. <mark>
 
    - #31 : Create GUI display text that informs users of potential MQTT broker connectivity issues and solutions.
 
-### Milestone 
+### Milestone 7
 Implement GUI starting screen on the WIO terminal. <mark>(Sprint 2)</mark>
 
 - **FR-9**: The system shall display a unique interactable screen on launch.
