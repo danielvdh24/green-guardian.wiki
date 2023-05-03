@@ -68,21 +68,21 @@ Implement WIO TERMINAL GUI display for WiFi and MQTT broker connectivity. <mark>
 
 - **FR-7**: The system shall allow users to see WiFi connectivity process on the WIO terminal.
 
-   - #: Create a "establishing WiFi connectivity" display on the WIO GUI.
-   - #: Create a WiFi connectivity failure and success display the WIO GUI.
+   - #26 : Create a "establishing WiFi connectivity" display on the WIO GUI.
+   - #27 : Create a WiFi connectivity failure and success display the WIO GUI.
 
 - **NFR-3**: The system shall clearly inform user of potential WiFi connectivity issues and solutions.
 
-   - #: Create GUI display text that informs users of potential WiFi connectivity issues and solutions.
+   - #28 : Create GUI display text that informs users of potential WiFi connectivity issues and solutions.
 
 - **FR-8**: The system shall allow users to see MQTT broker connectivity process on the WIO terminal.
 
-   - #: Create a "MQTT broker connection processing" display on the WIO GUI.
-   - #: Create a MQTT broker connectivity failure and success display the WIO GUI.
+   - #29 : Create a "MQTT broker connection processing" display on the WIO GUI.
+   - #30 : Create a MQTT broker connectivity failure and success display the WIO GUI.
 
 - **NFR-4**: The system shall clearly inform user of potential MQTT broker connectivity issues and solutions.
 
-   - #: Create GUI display text that informs users of potential MQTT broker connectivity issues and solutions.
+   - #31 : Create GUI display text that informs users of potential MQTT broker connectivity issues and solutions.
 
 ### Milestone 
 Implement GUI starting screen on the WIO terminal. <mark>(Sprint 2)</mark>
