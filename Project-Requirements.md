@@ -51,13 +51,11 @@ Implement PC GUI display of GROVE component sensory data <mark>(~~Sprint 1~~ Spr
 ### [Milestone 5](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/milestones/5#tab-issues)
 Implement system alerts and notifications. <mark>(Sprint 2)</mark>
 
-- **FR-6**: The system shall send alerts when a sensor reading for a specific plant type is not within an optimal range.
+- **FR-6**: The system shall send alerts when a sensor reading for a plant is not within an optimal range.
 
-   - #: Create a function to instantiate and initialize plant objects. 
-   - #: Develop a mechanism that triggers sending alerts when moisture levels fall outside the optimal range for a specific plant type.
-   - #: Develop a mechanism that triggers sending alerts when light intensity levels fall outside the optimal range for a specific plant type.
-
-- **FR-**: TBA
+   - #22 : Develop a mechanism that triggers sending alerts when moisture levels fall outside the optimal range for a plant. 
+   - #23 : Develop a mechanism that triggers sending alerts when light intensity levels fall outside the optimal range for a plant.
+   - #24 : Develop a mechanism that turns of the sound alarm by pressing a button on the wio terminal.
 
 - **NFR-2**: The system shall produce clear and distinct notification/alert sounds.
 
@@ -89,24 +87,26 @@ Implement GUI starting screen on the WIO terminal. <mark>(Sprint 2)</mark>
 
 - **FR-9**: The system shall display a unique interactable screen on launch.
 
-   - #32 : Create a startup screen that loads on bootup.
+   - #32 : Create a start-up screen that loads on bootup.
    - #33 : Implement functionality for two buttons, online and offline.
 
 ### Milestone 
 Implement user control over comprised plant types. <mark>(~~Sprint 2~~ Sprint 3)</mark>
 
-- **FR-**: The system shall allow users to manage plant types.
+- **FR-10**: The system shall determine if a plant is within optimal range based of a history of its data values.
  
-   - #: Implement a UI for defining a new plant type.
-   - #: Implement backend functionality for adding and saving a new plant type.
-   - #: Implement a UI for removing a plant type.
-   - #: Implement backend functionality for removing a plant type.
-   - #: Implement UI for changing a plant type.
-   - #: Implement backend functionality for changing a plant type.
+   - #35 : Develop a mechanism that triggers alerts based off a plants light data history.
+   - #36 : Develop a mechanism that triggers alerts based off a plants moisture data history.
 
-- **FR-**: The system shall operate differently based on the plant type.
+- **FR-11**: The system shall allow users to manage plant types.
 
-   - #: Determine optimal ranges for each plant type and update system to reflect those values.
+   - #37 : Create a function to instantiate and initialize plant objects.
+   - #38 : Implement UI for changing a plant type.
+   - #39 : Implement backend functionality for changing a plant type.
+
+- **FR-12**: The system shall operate differently based on the plant type.
+
+  - #40 : Determine optimal ranges for each plant type and update system to reflect those values.
 
 ### Milestone
 Implement WIO TERMINAL state configuration. <mark>(Sprint 3)</mark>
