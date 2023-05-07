@@ -54,7 +54,7 @@ Implement system alerts and notifications. <mark>(Sprint 2)</mark>
 - **FR-6**: The system shall send alerts when a sensor reading for a plant is not within an optimal range.
 
    - #35 : Develop a mechanism that triggers sending alerts when light intensity levels and/or moisture levels fall outside the optimal range for a plant.
-   - #24 : Develop a mechanism that turns of the sound alarm by pressing a button on the wio terminal.
+   - #36 : Develop a mechanism that turns of the sound alarm by pressing a button on the wio terminal.
 
 - **NFR-2**: The system shall produce clear and distinct notification/alert sounds.
 
