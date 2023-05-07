@@ -25,7 +25,7 @@ Concepts learned:
 3. Binding the external controls of the Wio terminal to certain functions.
 
 ## Video Demo
-- 
+- [Presentation](https://docs.google.com/presentation/d/1YWPBlg2qY7OviTOw0LfXPMURB0J1882y4tbpS4Gj4D0/edit?usp=sharing)
 
 ---
 
