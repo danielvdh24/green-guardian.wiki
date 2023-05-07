@@ -94,8 +94,7 @@ Implement user control over comprised plant types. <mark>(~~Sprint 2~~ Sprint 3)
 
 - **FR-10**: The system shall determine if a plant is within optimal range based of a history of its data values.
  
-   -  : Develop a mechanism that triggers alerts based off a plants light data history.
-   -  : Develop a mechanism that triggers alerts based off a plants moisture data history.
+   -  : Develop a mechanism that triggers alerts based off a plants light/moisture data history.
 
 - **FR-11**: The system shall allow users to manage plant types.
 
