@@ -53,7 +53,7 @@ Implement system alerts and notifications. <mark>(Sprint 2)</mark>
 
 - **FR-6**: The system shall send alerts when a sensor reading for a plant is not within an optimal range.
 
-   - #23 : Develop a mechanism that triggers sending alerts when light intensity levels and/or moisture levels fall outside the optimal range for a plant.
+   - #35 : Develop a mechanism that triggers sending alerts when light intensity levels and/or moisture levels fall outside the optimal range for a plant.
    - #24 : Develop a mechanism that turns of the sound alarm by pressing a button on the wio terminal.
 
 - **NFR-2**: The system shall produce clear and distinct notification/alert sounds.
@@ -94,18 +94,18 @@ Implement user control over comprised plant types. <mark>(~~Sprint 2~~ Sprint 3)
 
 - **FR-10**: The system shall determine if a plant is within optimal range based of a history of its data values.
  
-   - #35 : Develop a mechanism that triggers alerts based off a plants light data history.
-   - #36 : Develop a mechanism that triggers alerts based off a plants moisture data history.
+   - # : Develop a mechanism that triggers alerts based off a plants light data history.
+   - # : Develop a mechanism that triggers alerts based off a plants moisture data history.
 
 - **FR-11**: The system shall allow users to manage plant types.
 
-   - #37 : Create a function to instantiate and initialize plant objects.
-   - #38 : Implement UI for changing a plant type.
-   - #39 : Implement backend functionality for changing a plant type.
+   - # : Create a function to instantiate and initialize plant objects.
+   - # : Implement UI for changing a plant type.
+   - # : Implement backend functionality for changing a plant type.
 
 - **FR-12**: The system shall operate differently based on the plant type.
 
-  - #40 : Determine optimal ranges for each plant type and update system to reflect those values.
+  - # : Determine optimal ranges for each plant type and update system to reflect those values.
 
 ### Milestone
 Implement WIO TERMINAL state configuration. <mark>(Sprint 3)</mark>
