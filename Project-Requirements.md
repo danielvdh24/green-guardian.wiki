@@ -107,7 +107,7 @@ Implement user control over comprised plant types. <mark>(~~Sprint 2~~ Sprint 3)
   -  #: Determine optimal ranges for each plant type and update system to reflect those values.
 
 ### Milestone 9
-Implement PC GUI settings. <mark>(Sprint 3)</mark>
+Implement settings PC GUI. <mark>(Sprint 3)</mark>
 
 - **FR-13**: The system shall provide additional functionality on the PC app.
    - #: Implement UI for changing system settings.
@@ -124,7 +124,7 @@ Implement WIO TERMINAL state configuration. <mark>(Sprint 3)</mark>
    - #: Design a user interface for setting up the initial configuration of the plant caring system.
 
 ### Milestone
-Implement PC GUI commands. <mark>(Sprint 3)</mark>
+Implement commands PC GUI. <mark>(Sprint 3)</mark>
 
 - **FR-**: The system shall allow the users to send commands to the system from an external device.
 
