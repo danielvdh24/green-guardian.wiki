@@ -37,7 +37,7 @@ Implement WIO TERMINAL sensor data transmission. <mark>(~~Sprint 1~~ Sprint 2)</
    - #16 : Develop error handling system for failed data transmission.
 
 ### [Milestone 4](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/milestones/4#tab-issues)
-Implement PC GUI display of GROVE component sensory data <mark>(~~Sprint 1~~ Sprint 2)</mark>
+Implement PC GUI display of GROVE component sensory data <mark>(~~Sprint 1~~ Sprint 3)</mark>
 
 - **FR-5**: The system shall allow users to see a summary of all sensor data on the external PC.
 
@@ -107,19 +107,26 @@ Implement user control over comprised plant types. <mark>(~~Sprint 2~~ Sprint 3)
   -  #: Determine optimal ranges for each plant type and update system to reflect those values.
 
 ### Milestone 9
-Implement GUI Options. <mark>(Sprint 3)</mark>
+Implement PC GUI settings. <mark>(Sprint 3)</mark>
 
 - **FR-13**: The system shall provide additional functionality on the PC app.
    - #: Implement UI for changing system settings.
-   - #: Implement a configuration file for storing and retrieving system settings.
    - #: Implement functionality for changing system settings.
-   - #: Implement UI for issuing commands to the system.
-   - #: Implement functionality for issuing commands to the system.
+
+### Milestone
+Implement WIO TERMINAL state configuration. <mark>(Sprint 3)</mark>
+
+- **FR-**: The system shall support configuration management.
+
+   - #: Implement a configuration file for storing and retrieving system settings.
+   - #: Develop a configuration validation system to ensure that the entered data is valid and consistent.
+   - #: Implement a configuration change log to track modifications made to the system settings.
+   - #: Design a user interface for setting up the initial configuration of the plant caring system.
 
 ### Milestone
 Implement PC GUI commands. <mark>(Sprint 3)</mark>
 
-- **FR-1**: The system shall allow the users to send commands to the system from an external device.
+- **FR-**: The system shall allow the users to send commands to the system from an external device.
 
    - #: Implement a user interface for sending messages/alerts to the system.
 
