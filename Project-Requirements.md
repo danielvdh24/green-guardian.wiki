@@ -89,22 +89,31 @@ Implement GUI starting screen on the WIO terminal. <mark>(Sprint 2)</mark>
    - #32 : Create a start-up screen that loads on bootup.
    - #33 : Implement functionality for two buttons, online and offline.
 
-### Milestone 
+### Milestone 8
 Implement user control over comprised plant types. <mark>(~~Sprint 2~~ Sprint 3)</mark>
 
 - **FR-10**: The system shall determine if a plant is within optimal range based of a history of its data values.
  
-   -  : Develop a mechanism that triggers alerts based off a plants light/moisture data history.
+   -  #: Develop a mechanism that triggers alerts based off a plants light/moisture data history.
 
 - **FR-11**: The system shall allow users to manage plant types.
 
-   -  : Create a function to instantiate and initialize plant objects.
-   -  : Implement UI for changing a plant type.
-   -  : Implement backend functionality for changing a plant type.
+   -  #: Create a function to instantiate and initialize plant objects.
+   -  #: Implement UI for changing a plant type.
+   -  #: Implement backend functionality for changing a plant type.
 
 - **FR-12**: The system shall operate differently based on the plant type.
 
-  -  : Determine optimal ranges for each plant type and update system to reflect those values.
+  -  #: Determine optimal ranges for each plant type and update system to reflect those values.
+
+### Milestone 9
+Implement GUI Options. <mark>(Sprint 3)</mark>
+
+- **FR-13**: The system shall provide additional functionality on the PC app.
+   - #: Implement UI for changing system settings.
+   - #: Implement functionality for changing system settings.
+   - #: Implement UI for issuing commands to the system.
+   - #: Implement functionality for issuing commands to the system.
 
 ### Milestone
 Implement WIO TERMINAL state configuration. <mark>(Sprint 3)</mark>
