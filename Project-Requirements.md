@@ -162,6 +162,8 @@ Other issues are listed here:
    - The affected issues are #3, #6.
 - #21: Rework GitLab project templates
    - The templates for bugs and requirements on GitLab were not ideal for our team, as they did not include all the necessary fields or included fields that was not relevant. As a result, we decided to rework the templates for our team to track and manage issues more effectively.
+- #37: Refactor code to use TFT draw instead of sprite
+   - While developing the Wi-Fi connectivity system for the Wio terminal, we found out that the spr drawings on the LCD get overridden by the rpcWiFi.h package, which is important to establish a Mqtt connection with the external PC. Other Wi-Fi libraries have been tested, however, no desirable outcomes were achieved, resulting in having to replace all instances of spr.
 ---
 
 Ready to take a break from our requirements? Head back to the [home page](home) for more information about Green Guardian.
