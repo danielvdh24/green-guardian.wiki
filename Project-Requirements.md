@@ -42,7 +42,7 @@ Implement PC GUI display of GROVE component sensory data <mark>(~~Sprint 1~~ Spr
 - **FR-5**: The system shall allow users to see a summary of all sensor data on the external PC.
 
    - #17 : On the PC app, create a panel to visualize sensor data.
-   - #18 : Develop code to display sensor data in real-time.
+   - #18 : Develop code to display sensor data.
 
 - **NFR-1**: The system shall display collected data in an organized manner.
 
