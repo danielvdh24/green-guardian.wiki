@@ -110,7 +110,6 @@ Implement user control over comprised plant types. <mark>(~~Sprint 2~~ Sprint 3)
 Implement settings PC GUI. <mark>(Sprint 3)</mark>
 
 - **FR-13**: The system shall provide additional functionality on the PC app.
-   - #: Implement UI for changing system settings.
    - #: Implement functionality for changing system settings.
    - #: Implement a configuration file for storing and retrieving system settings.
 
