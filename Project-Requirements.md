@@ -112,16 +112,7 @@ Implement settings PC GUI. <mark>(Sprint 3)</mark>
 - **FR-13**: The system shall provide additional functionality on the PC app.
    - #: Implement UI for changing system settings.
    - #: Implement functionality for changing system settings.
-
-### Milestone
-Implement WIO TERMINAL state configuration. <mark>(Sprint 3)</mark>
-
-- **FR-**: The system shall support configuration management.
-
    - #: Implement a configuration file for storing and retrieving system settings.
-   - #: Develop a configuration validation system to ensure that the entered data is valid and consistent.
-   - #: Implement a configuration change log to track modifications made to the system settings.
-   - #: Design a user interface for setting up the initial configuration of the plant caring system.
 
 ### Milestone
 Implement commands PC GUI. <mark>(Sprint 3)</mark>
