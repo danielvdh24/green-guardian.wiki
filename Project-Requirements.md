@@ -55,17 +55,17 @@ Implement PC GUI and functionality <mark>(~~Sprint 1~~ Sprint 3)</mark>
 
 - **FR-14**: The system shall allow the users to send commands to the system from PC GUI.
 
-   - #: Implement a user interface that can display options for a user to switch between automatic and 
+   - #40 : Implement a user interface that can display options for a user to switch between automatic and 
         manual mode.
-   - #: Implement logic that allows a user to switch between automatic and manual 
+   - #41 : Implement logic that allows a user to switch between automatic and manual 
         mode.
-   - #: Implement a user interface that can display options for manual adjustment of on/off state for the 
+   - #42 : Implement a user interface that can display options for manual adjustment of on/off state for the 
         light bulb led light.
-   - #: Implement logic that allows a user to manually adjust the on/off state for the light bulb led 
+   - #43 : Implement logic that allows a user to manually adjust the on/off state for the light bulb led 
         light.
-   - #: Implement a user interface that can display options for setting a on/off time schedule for the on- 
+   - #44 : Implement a user interface that can display options for setting a on/off time schedule for the on- 
         state of the light bulb led light.
-   - #: Implement logic that allows a user to set a on/off time schedule for the on- 
+   - #45 : Implement logic that allows a user to set a on/off time schedule for the on- 
         state of the light bulb led light.
 
 
