@@ -50,8 +50,8 @@ Implement PC GUI and functionality <mark>(~~Sprint 1~~ Sprint 3)</mark>
 
 - **FR-13**: The system shall provide ability to change system configuration through PC GUI.
 
-   - #: Implement functionality for changing system settings.
-   - #: Implement a configuration file for storing and retrieving system settings.
+   - #38 : Implement functionality for changing system settings.
+   - #39 : Implement a configuration file for storing and retrieving system settings.
 
 - **FR-14**: The system shall allow the users to send commands to the system from PC GUI.
 
