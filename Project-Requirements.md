@@ -37,7 +37,7 @@ Implement WIO TERMINAL sensor data transmission. <mark>(~~Sprint 1~~ Sprint 2)</
    - #16 : Develop error handling system for failed data transmission.
 
 ### [Milestone 4](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/milestones/4#tab-issues)
-Implement PC GUI display of GROVE component sensory data <mark>(~~Sprint 1~~ Sprint 3)</mark>
+Implement PC GUI and functionality <mark>(~~Sprint 1~~ Sprint 3)</mark>
 
 - **FR-5**: The system shall allow users to see a summary of all sensor data on the external PC.
 
@@ -47,6 +47,27 @@ Implement PC GUI display of GROVE component sensory data <mark>(~~Sprint 1~~ Spr
 - **NFR-1**: The system shall display collected data in an organized manner.
 
    - #19 : Ensure that the data is easily understandable and useful for users.
+
+- **FR-13**: The system shall provide ability to change system configuration through PC GUI.
+
+   - #: Implement functionality for changing system settings.
+   - #: Implement a configuration file for storing and retrieving system settings.
+
+- **FR-14**: The system shall allow the users to send commands to the system from PC GUI.
+
+   - #: Implement a user interface that can display options for a user to switch between automatic and 
+        manual mode.
+   - #: Implement logic that allows a user to switch between automatic and manual 
+        mode.
+   - #: Implement a user interface that can display options for manual adjustment of on/off state for the 
+        light bulb led light.
+   - #: Implement logic that allows a user to manually adjust the on/off state for the light bulb led 
+        light.
+   - #: Implement a user interface that can display options for setting a on/off time schedule for the on- 
+        state of the light bulb led light.
+   - #: Implement logic that allows a user to set a on/off time schedule for the on- 
+        state of the light bulb led light.
+
 
 ### [Milestone 5](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/milestones/5#tab-issues)
 Implement system alerts and notifications. <mark>(Sprint 2)</mark>
@@ -105,43 +126,6 @@ Implement user control over comprised plant types. <mark>(~~Sprint 2~~ Sprint 3)
 - **FR-12**: The system shall operate differently based on the plant type.
 
   -  #: Determine optimal ranges for each plant type and update system to reflect those values.
-
-### Milestone 9
-Implement settings PC GUI. <mark>(Sprint 3)</mark>
-
-- **FR-13**: The system shall provide additional functionality on the PC app.
-   - #: Implement functionality for changing system settings.
-   - #: Implement a configuration file for storing and retrieving system settings.
-
-### Milestone
-Implement commands PC GUI. <mark>(Sprint 3)</mark>
-
-- **FR-**: The system shall allow the users to send commands to the system from an external device.
-
-   - #: Implement a user interface for sending messages/alerts to the system.
-
-- **FR-**: The system shall allow users to switch between automatic mode and manual mode for the lightness of the led light.
-
-   - #: Implement a user interface that can display options for a user to switch between automatic and 
-        manual mode.
-   - #: Implement logic that allows a user to switch between automatic and manual 
-        mode.
-
-- **FR-**: The system shall allow users to manually turn on/off the light bulb led light in manual mode.
-
-   - #: Implement a user interface that can display options for manual adjustment of on/off state for the 
-        light bulb led light.
-   - #: Implement logic that allows a user to manually adjust the on/off state for the light bulb led 
-        light.
-
-- **FR-**: The system shall allow users in manual mode to set an on/off time schedule for when light is to be 
-turned on.
-
-   - #: Implement a user interface that can display options for setting a on/off time schedule for the on- 
-        state of the light bulb led light.
-   - #: Implement logic that allows a user to set a on/off time schedule for the on- 
-        state of the light bulb led light.
-
 
 ## Note :notebook: 
 The milestones and requirements listed above will be linked to their respective issues as they are created.
