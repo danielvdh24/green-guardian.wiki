@@ -113,19 +113,19 @@ Implement GUI starting screen on the WIO terminal. <mark>(Sprint 2)</mark>
 ### Milestone 8
 Implement user control over comprised plant types. <mark>(~~Sprint 2~~ Sprint 3)</mark>
 
-- **FR-10**: The system shall determine if a plant is within optimal range based of a history of its data values.
+- **FR-10**: The system shall determine if a plant is within optimal range based off a history of its data values.
  
-   -  #: Develop a mechanism that triggers alerts based off a plants light/moisture data history.
+   -  #46 : Develop a mechanism that triggers alerts based off a plants light/moisture data history.
 
 - **FR-11**: The system shall allow users to manage plant types.
 
-   -  #: Create a function to instantiate and initialize plant objects.
-   -  #: Implement UI for changing a plant type.
-   -  #: Implement backend functionality for changing a plant type.
+   -  #47 : Create a function to instantiate and initialize plant objects.
+   -  #48 : Implement UI for changing a plant type.
+   -  #49 : Implement backend functionality for changing a plant type.
 
 - **FR-12**: The system shall operate differently based on the plant type.
 
-  -  #: Determine optimal ranges for each plant type and update system to reflect those values.
+  -  #50 : Determine optimal ranges for each plant type and update system to reflect those values.
 
 ## Note :notebook: 
 The milestones and requirements listed above will be linked to their respective issues as they are created.
