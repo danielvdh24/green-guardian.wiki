@@ -27,7 +27,7 @@ Implement WIO TERMINAL GUI data display. <mark>(Sprint 1)</mark>
    - #12 : Provide error handling for unexpected or missing sensor data.
 
 ### [Milestone 3](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/milestones/3#tab-issues)
-Implement WIO TERMINAL sensor data transmission. <mark>(~~Sprint 1~~ Sprint 2)</mark>
+Implement WIO TERMINAL sensor data transmission. <mark>(~~Sprint 1~~ Sprint 3)</mark>
 
 - **FR-4**: The WIO terminal shall be able to transmit the sensor data to the external PC.
 
