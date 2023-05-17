@@ -142,6 +142,8 @@ Other issues are listed here:
    - While developing the Wi-Fi connectivity system for the Wio terminal, we found out that the spr drawings on the LCD get overridden by the rpcWiFi.h package, which is important to establish a Mqtt connection with the external PC. Other Wi-Fi libraries have been tested, however, no desirable outcomes were achieved, resulting in having to replace all instances of spr.
 - #51: Change temperature sensor and reformat code
    - We came to realize that the original temperature sensor v1.2 was not working as desired, as its values were not at all accurate. As a result we had to switch to the Temperature and Humidity sensor. This issue also comes with a few code enhancements, namely formatting.
+- #53: Fix bug in FR-4 that causes sensor values to flicker
+   - We came across a small bug that caused the sensor values on the Wio Terminal to flicker. This was caused by the non-asynchronous while loops. To address this issue, we refactored the errorSound method to utilize looping switch statements. This approach allows for a more efficient and non-blocking execution of the sound playback.
 ---
 
 Ready to take a break from our requirements? Head back to the [home page](home) for more information about Green Guardian.
