@@ -117,15 +117,13 @@ Implement user control over comprised plant types. <mark>(~~Sprint 2~~ Sprint 3)
  
    -  #46 : Develop a mechanism that triggers alerts based off a plants light/moisture data history.
 
-- **FR-11**: The system shall allow users to manage plant types.
+- **FR-11**: The system shall allow users to manage plant types with unique behaviour.
 
-   -  #47 : Create a function to instantiate and initialize plant objects.
+   -  #47 : Create functionality for unique plant types.
    -  #48 : Implement UI for changing a plant type.
    -  #49 : Implement backend functionality for changing a plant type.
-
-- **FR-12**: The system shall operate differently based on the plant type.
-
-  -  #50 : Determine optimal ranges for each plant type and update system to reflect those values.
+   -  #50 : Determine optimal ranges for each plant type and update system to reflect those values.
+  
 
 ## Note :notebook: 
 The milestones and requirements listed above will be linked to their respective issues as they are created.
