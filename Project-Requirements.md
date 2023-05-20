@@ -144,6 +144,8 @@ Other issues are listed here:
    - Mistake in variable name while developing fr-10, corrected gracefully.
 - #53: Fix bug in FR-4 that causes sensor values to flicker
    - We came across a small bug that caused the sensor values on the Wio Terminal to flicker. This was caused by the non-asynchronous while loops. To address this issue, we refactored the errorSound method to utilize looping switch statements. This approach allows for a more efficient and non-blocking execution of the sound playback.
+- #54: Add to queue fix and other qol changes
+   - There was a bug in the queue update for Moisture, Light, and Temperature levels which occurs when the currentTime is equal to the interval variable.
 ---
 
 Ready to take a break from our requirements? Head back to the [home page](home) for more information about Green Guardian.
