@@ -109,6 +109,7 @@ Implement GUI starting screen on the WIO terminal. <mark>(Sprint 2)</mark>
 
    - #32 : Create a start-up screen that loads on bootup.
    - #33 : Implement functionality for two buttons, online and offline.
+   - #55 : Implement lock system with modified starting screen.
 
 ### Milestone 8
 Implement user control over comprised plant types. <mark>(~~Sprint 2~~ Sprint 3)</mark>
