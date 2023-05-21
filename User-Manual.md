@@ -1,4 +1,13 @@
-Welcome to the user manual page! Here, you'll find comprehensive guidance on how to navigate and utilize Green Guardian.
+Welcome to Green Guardian's User Manual page! In this space, we've consolidated everything you need to configure to navigate and utilize Green Guardian. 
+
+It's recommended to follow these instructions in the order provided to ensure a smooth and error-free installation process. Goodluck!
+
+- [IDE Installation](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/wikis/User%20Manual#ide-installation): We begin by installing Arduino IDE, a crucial software needed to integrate our code into your system.
+- [Libraries Installation](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/wikis/User%20Manual#libraries-installation): Next, we need to ensure your Arduino IDE is loaded with the necessary libraries for successful code compilation.
+- [MQTT Installation and Configuration](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/wikis/User%20Manual#mqtt-installation-and-configuration): To enable communication between the PC app and the Wio Terminal, we make use of MQTT.
+- [Wio Terminal Installation](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/wikis/User%20Manual#wio-terminal-installation): This is where we bring your Wio Terminal to life by uploading the Green Guardian code onto it.
+- [PC app Installation](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/wikis/User%20Manual#pc-app-installation): This section guides you through the steps of building and installing the PC application using Maven.
+- [Configuring the Sensor Pins](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/wikis/User%20Manual#configuring-the-sensor-pins): To ensure accurate data collection and proper functionality of the system, it's important to correctly set up and connect the sensor pins.
 
 # IDE Installation
 The Arduino IDE is an essential tool required to upload and run our code on your system. Here are the steps to follow:
@@ -53,6 +62,8 @@ Our system is built around the MQTT protocol for communication between the PC ap
 
 **Disclaimer**: If prompted with an Administrator Permission problem, copy the file into your Desktop then make the changes in that copy. Delete the original file from the Mosquitto directory, and move your copy into it.
 
+4. Restart your computer to apply the changes.
+
 # Wio Terminal Installation
 Now we'll guide you through the process of finally uploading the Green Guardian code onto your Wio Terminal. Get ready to bring your terminal to life!
 
@@ -105,7 +116,7 @@ Ensure you have [Java 20](https://www.oracle.com/java/technologies/javase/jdk20-
 4. Now the Green Guardian application should be running.
 
 # Configuring the Sensor Pins
-Here are the steps to correctly set up and connect the sensor pins for your components. This is a crucial step to ensure accurate data collection and proper functionality of your system.
+Here are the steps to correctly set up and connect the sensor pins for your components. This is a crucial step to ensure accurate data collection and proper functionality of your system. You'll need multiple jumper wires to connect them.
 
 The List of Required Sensors:
 
@@ -129,5 +140,7 @@ On the front of the Wio Terminal, refer to this map:
 
 <img src="uploads/ab02bfbc6d62c065e6f29c6baaa6cd4d/WT-GROVE.jpeg" height="500px">
 
-Connect the **GROVE RGB LED Stick** to BCM3 (left port) and the **GROVE Moisture Sensor** to BCM27 (right port). 
+Connect the **GROVE RGB LED Stick** to BCM3 (left port) and the **GROVE Moisture Sensor** to BCM27 (right port).
+
+
 
