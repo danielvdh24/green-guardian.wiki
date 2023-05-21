@@ -147,6 +147,10 @@ Other issues are listed here:
    - We came across a small bug that caused the sensor values on the Wio Terminal to flicker. This was caused by the non-asynchronous while loops. To address this issue, we refactored the errorSound method to utilize looping switch statements. This approach allows for a more efficient and non-blocking execution of the sound playback.
 - #54: Add to queue fix and other qol changes
    - There was a bug in the queue update for Moisture, Light, and Temperature levels which occurs when the currentTime is equal to the interval variable.
+- #56: Add missing method arguments for mqtt publishes in javafx
+   - Added a fix for the PC app to request the Wio Terminal to publish sensor data.
+- #57: Changed WiFi and MQTT connectivity screen fonts on Wio terminal for improved UI
+   - Enhanced the Wi-Fi and MQTT connectivity screen to display the same fonts to ensure consistency and user appeal.
 ---
 
 Ready to take a break from our requirements? Head back to the [home page](home) for more information about Green Guardian.
