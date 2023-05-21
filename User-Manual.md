@@ -23,7 +23,8 @@ The Arduino IDE is an essential tool required to upload and run our code on your
 # Libraries Installation
 Here are the steps to install all the necessary software dependencies and libraries for our code to compile.
 
-On the Arduino IDE, locate the icon for the library manager. 
+On the Arduino IDE, locate the icon for the library manager.
+
 <img src="uploads/fdc6de5f81a4855095a606cca75c74c9/image.png" height="400px">
 
 Use the search function to find and install the following necessary libraries.
