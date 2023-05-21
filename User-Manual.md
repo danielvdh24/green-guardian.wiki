@@ -52,7 +52,7 @@ Our system is built around the MQTT protocol for communication between the PC ap
 
 **Disclaimer**: If prompted with an Administrator Permission problem, copy the file into your Desktop then make the changes in that copy. Delete the original file from the Mosquitto directory, and move your copy into it.
 
-# Green Guardian Installation
+# Wio Terminal Installation
 Now we'll guide you through the process of finally uploading the Green Guardian code onto your Wio Terminal. Get ready to bring your terminal to life!
 
 Ensure you have [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) to be able to clone our project.
@@ -73,7 +73,48 @@ If you don't have an SSH key or prefer HTTPS: Use the following command to clone
 
 4. Using the Arduino IDE, navigate to File > Open and select the GreenGuardianMain.ino file inside `green-guardian\GreenGuardianMain`. Two files will be automatically opened in different tabs, `Free_Fonts.h` and `wifiauth.h`.
 
-5. In `GreenGuardianMain.ino`, navigate to line ##
+5. In `GreenGuardianMain.ino`, navigate to line 68 and replace the 0s with your IPv4 address - obtained by running ipconfig in your Terminal on Windows. And set the port to 1883.
 
+<img src="uploads/1300949aa0f6609b82e002bdae4c55cd/2023_05_21_19_40_08_.png" height="400px">
+![Untitled](uploads/466ae286b6ad9f839919fe86ba1713be/Untitled.png)
 
+6. In the `wifiauth.h` file, configure your Wi-Fi name and password like so:
+
+![image](uploads/e812a0d04390da196a3403103982543a/image.png) 
+
+7. Connect your Wio Terminal to your computer with the provided USB to USB-C cable, and select the Board on the drop down menu:
+
+![image](uploads/b5dc39e97070a6379027a935a5dc0131/image.png)
+
+8. Finally, upload your code into the Wio Terminal:
+
+![Untitled](uploads/8685f6ed2c7c69e76656ebb50c4ceab7/Untitled.png)
+
+# PC app Installation
+In this section we'll walk you through the steps to build and install the PC application using Maven.
+
+Ensure you have [Java 20](https://www.oracle.com/java/technologies/javase/jdk20-archive-downloads.html) and [Maven](https://maven.apache.org/download.cgi) installed. If you have problems with installing Maven, [here](https://phoenixnap.com/kb/install-maven-windows) is a recommended guide.
+
+1. Within your Terminal, navigate into the cloned Green Guardian directory using `cd path/to/green-guardian/`
+
+2. Run the command `mvn clean package` to clean the project, compile the source code, and package the code into a deployable artifact. A new subfolder `target` should be created.
+
+3. Navigate into the `target` folder and run `java -jar green_guardian-1.0-SNAPSHOT-jar-with-dependencies`
+
+4. Now the Green Guardian application should be running.
+
+# Configuring the Sensor Pins
+Here are the steps to correctly set up and connect the sensor pins for your components. This is a crucial step to ensure accurate data collection and proper functionality of your system.
+
+The List of Required Sensors:
+
+- Arduino Wio Seed Terminal [:link:](https://wiki.seeedstudio.com/Wio-Terminal-Getting-Started/)
+- GROVE Light Sensor [:link:](https://wiki.seeedstudio.com/Grove-Light_Sensor/)
+- GROVE Moisture Sensor [:link:](https://wiki.seeedstudio.com/Grove-Moisture_Sensor/)
+- GROVE Temperature Sensor [:link:](https://wiki.seeedstudio.com/Grove-Temperature_Sensor/)
+- GROVE RGB LED Stick [:link:](https://wiki.seeedstudio.com/Grove-RGB_LED_Stick-10-WS2813_Mini)
+- Red LED [:link:](https://wiki.seeedstudio.com/Grove-Red_LED)
+- Blue LED [:link:](https://wiki.seeedstudio.com/Grove-Blue_LED)
+
+//
 
