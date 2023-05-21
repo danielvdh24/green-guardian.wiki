@@ -112,10 +112,22 @@ The List of Required Sensors:
 - Arduino Wio Seed Terminal [:link:](https://wiki.seeedstudio.com/Wio-Terminal-Getting-Started/)
 - GROVE Light Sensor [:link:](https://wiki.seeedstudio.com/Grove-Light_Sensor/)
 - GROVE Moisture Sensor [:link:](https://wiki.seeedstudio.com/Grove-Moisture_Sensor/)
-- GROVE Temperature Sensor [:link:](https://wiki.seeedstudio.com/Grove-Temperature_Sensor/)
+- GROVE Temperature & Humidity Sensor [:link:](https://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/)
 - GROVE RGB LED Stick [:link:](https://wiki.seeedstudio.com/Grove-RGB_LED_Stick-10-WS2813_Mini)
 - Red LED [:link:](https://wiki.seeedstudio.com/Grove-Red_LED)
 - Blue LED [:link:](https://wiki.seeedstudio.com/Grove-Blue_LED)
 
-//
+Use the following sensor map for reference:
+
+<img src="uploads/47c83456cce4d0f4196d865bb72f61fb/Pin_Diagram.jpg" height="500px">
+
+The colors below corresponds to the jumper wires' colors
+
+![image](uploads/3008888dcf87612ccb47b05043d47113/image.png)
+
+On the front of the Wio Terminal, refer to this map:
+
+<img src="uploads/ab02bfbc6d62c065e6f29c6baaa6cd4d/WT-GROVE.jpeg" height="500px">
+
+Connect the **GROVE RGB LED Stick** to BCM3 (left port) and the **GROVE Moisture Sensor** to BCM27 (right port). 
 
