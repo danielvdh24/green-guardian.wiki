@@ -142,5 +142,6 @@ On the front of the Wio Terminal, refer to this map:
 
 Connect the **GROVE RGB LED Stick** to BCM3 (left port) and the **GROVE Moisture Sensor** to BCM27 (right port).
 
+---
 
-
+That's all we have for the User Manual! Head back to the [home page](Home) for something different.
