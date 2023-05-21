@@ -25,9 +25,6 @@ Concepts learned:
 2. Synchronization between the PC app and the Wio Terminal in terms of time.
 3. Launching the Mosquitto broker and disabling the auto launching broker service.
 
-## Video Demo
-- #
-
 ---
 
 That's been all the sprints! Get back to the [home page](home)!
