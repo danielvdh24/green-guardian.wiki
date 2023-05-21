@@ -58,6 +58,8 @@ Our system is built around the MQTT protocol for communication between the PC ap
 
 `listener 1883 0.0.0.0`
 
+**If port 1883 is used by another service, choose another port number that a service is not using**
+
 <img src="uploads/7c5b6e335c35eb64c1a4f38d1c8cf969/2023_05_21_16_15_48_mosquitto.conf_Notepads.png" height="400px">
 
 **Disclaimer**: If prompted with an Administrator Permission problem, copy the file into your Desktop then make the changes in that copy. Delete the original file from the Mosquitto directory, and move your copy into it.
@@ -85,7 +87,7 @@ If you don't have an SSH key or prefer HTTPS: Use the following command to clone
 
 4. Using the Arduino IDE, navigate to File > Open and select the GreenGuardianMain.ino file inside `green-guardian\GreenGuardianMain`. Two files will be automatically opened in different tabs, `Free_Fonts.h` and `wifiauth.h`.
 
-5. In `GreenGuardianMain.ino`, navigate to line 68 and replace the 0s with your IPv4 address - obtained by running ipconfig in your Terminal on Windows. And set the port to 1883.
+5. In `GreenGuardianMain.ino`, navigate to line 68 and replace the 0s with your IPv4 address - obtained by running ipconfig in your Terminal on Windows. And set the port to what you've configured in your mosquitto.conf file.
 
 <img src="uploads/1300949aa0f6609b82e002bdae4c55cd/2023_05_21_19_40_08_.png" height="400px">
 ![Untitled](uploads/466ae286b6ad9f839919fe86ba1713be/Untitled.png)
@@ -93,6 +95,10 @@ If you don't have an SSH key or prefer HTTPS: Use the following command to clone
 6. In the `wifiauth.h` file, configure your Wi-Fi name and password like so:
 
 ![image](uploads/e812a0d04390da196a3403103982543a/image.png) 
+
+**WiFi access point needs to be configured to be using WPA2-personal or lower security setting**
+
+**The computer and the Wio terminal needs to be connected to same WiFi so that they can communicate within the same local network**
 
 7. Connect your Wio Terminal to your computer with the provided USB to USB-C cable, and select the Board on the drop down menu:
 
