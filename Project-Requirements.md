@@ -129,7 +129,7 @@ Implement user control over comprised plant types. <mark>(~~Sprint 2~~ Sprint 3)
 ## Note :notebook: 
 The milestones and requirements listed above will be linked to their respective issues as they are created.
 
-Other issues are listed here:
+Untracked issues are listed here:
 - #20: Change light sensor pin mode configuration
    - This was a change to the source code that we had to make since the GROVE Light Sensor was not working as intended. It's values were inaccurate and the output occasionally got bigger even in complete darkness. We are now using the Arduino Seeed Terminal's built-in light sensor itself.
    - The affected issues are #3, #6.
