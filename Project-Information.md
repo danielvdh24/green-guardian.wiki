@@ -35,7 +35,7 @@ Here are some additional details about the project, including constraints and as
 - We assume that all group members partake in some form and contribute in some manner.
 - We assume that we will adopt the adequate skills to develop our project.
 
-### Stakeholders :handshake_tone2: 
+### Stakeholders :handshake:
 - Teaching Assistants
 - University
 - Professors
