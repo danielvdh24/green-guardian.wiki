@@ -1,6 +1,6 @@
 This page contains information about us, the team working on the Green Guardian project, along with our process and methods. 
 
-# Meet the team! :wave_tone2: 
+# Meet the team 👋
 We, the backbone of this project, consist of 6 members who all have diverse backgrounds and skills.
 
 - **Daniel Van Den Heuvel** - As a software engineering student, I like how we’ll be able to solve real-world problems! With this project, I expect to further develop my team communication skills alongside learning about the Arduino.
