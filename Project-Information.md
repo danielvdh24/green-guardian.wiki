@@ -23,26 +23,26 @@ The objective of our project is to design and implement an intelligent plant wat
 ## Project Details
 Here are some additional details about the project, including constraints and assumptions, stakeholders involved, identified risks, and the tools we use.
 
-### Project Constraints :warning:
+### Project Constraints ⚠️ 
 - Sensor quality - the quality and range of the moisture, light, and temperature sensor.
 - Device storage - the amount of data that the Arduino can hold.
 - Available time - the amount of time that we have available.
 - Personal technical insight and capability - attained knowledge/experience so far and capability towards learning the new required concepts and tasks.
 
-### Project Assumptions :thought_balloon: 
+### Project Assumptions 💭 
 - We assume availability of the required sensors for developing and testing the system.
 - We assume that the components are functional.
 - We assume that all group members partake in some form and contribute in some manner.
 - We assume that we will adopt the adequate skills to develop our project.
 
-### Stakeholders :handshake:
+### Stakeholders 🤝 
 - Teaching Assistants
 - University
 - Professors
 - Device Users
 - Development Team
 
-### Risks :exclamation: 
+### Risks ❗ 
 
 - Absence of team members which includes the possibility of members falling ill or other personal issues.
 - That our initial project idea gets rejected or fails. 
@@ -53,7 +53,7 @@ Here are some additional details about the project, including constraints and as
 - Git workflows not followed correctly.
 - Poor team communication, with regard to cohesion and responding in a timely manner.
 
-### Tools Used :toolbox:
+### Tools Used 🧰 
 - Trello - a project management tool to track work progress.
 - Discord - a social platform used to communicate and share media.
 - Google Drive - a document sharing tool to collaborate on project material.
