@@ -2,12 +2,12 @@ Welcome to Green Guardian's User Manual page! In this space, we've consolidated 
 
 It's recommended to follow these instructions in the order provided to ensure a smooth and error-free installation process. Goodluck!
 
-- [IDE Installation](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/wikis/User%20Manual#ide-installation): We begin by installing Arduino IDE, a crucial software needed to integrate our code into your system.
-- [Libraries Installation](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/wikis/User%20Manual#libraries-installation): Next, we need to ensure your Arduino IDE is loaded with the necessary libraries for successful code compilation.
-- [MQTT Installation and Configuration](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/wikis/User%20Manual#mqtt-installation-and-configuration): To enable communication between the PC app and the Wio Terminal, we make use of MQTT.
-- [Wio Terminal Installation](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/wikis/User%20Manual#wio-terminal-installation): This is where we bring your Wio Terminal to life by uploading the Green Guardian code onto it.
-- [PC app Installation](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/wikis/User%20Manual#pc-app-installation): This section guides you through the steps of building and installing the PC application using Maven.
-- [Configuring the Sensor Pins](https://git.chalmers.se/courses/dit113/2023/group-3/green-guardian/-/wikis/User%20Manual#configuring-the-sensor-pins): To ensure accurate data collection and proper functionality of the system, it's important to correctly set up and connect the sensor pins.
+- [IDE Installation](https://github.com/danielvdh24/green-guardian/wiki/User-Manual#ide-installation): We begin by installing Arduino IDE, a crucial software needed to integrate our code into your system.
+- [Libraries Installation](https://github.com/danielvdh24/green-guardian/wiki/User-Manual#libraries-installation): Next, we need to ensure your Arduino IDE is loaded with the necessary libraries for successful code compilation.
+- [MQTT Installation and Configuration](https://github.com/danielvdh24/green-guardian/wiki/User-Manual#mqtt-installation-and-configuration): To enable communication between the PC app and the Wio Terminal, we make use of MQTT.
+- [Wio Terminal Installation](https://github.com/danielvdh24/green-guardian/wiki/User-Manual#wio-terminal-installation): This is where we bring your Wio Terminal to life by uploading the Green Guardian code onto it.
+- [PC App Installation](https://github.com/danielvdh24/green-guardian/wiki/User-Manual#pc-app-installation): This section guides you through the steps of building and installing the PC application using Maven.
+- [Configuring the Sensor Pins](https://github.com/danielvdh24/green-guardian/wiki/User-Manual#configuring-the-sensor-pins): To ensure accurate data collection and proper functionality of the system, it's important to correctly set up and connect the sensor pins.
 
 # IDE Installation
 The Arduino IDE is an essential tool required to upload and run our code on your system. Here are the steps to follow:
@@ -108,7 +108,7 @@ If you don't have an SSH key or prefer HTTPS: Use the following command to clone
 
 ![Untitled](uploads/8685f6ed2c7c69e76656ebb50c4ceab7/Untitled.png)
 
-# PC app Installation
+# PC App Installation
 In this section we'll walk you through the steps to build and install the PC application using Maven.
 
 Ensure you have [Java 20](https://www.oracle.com/java/technologies/javase/jdk20-archive-downloads.html) and [Maven](https://maven.apache.org/download.cgi) installed. If you have problems with installing Maven, [here](https://phoenixnap.com/kb/install-maven-windows) is a recommended guide.
