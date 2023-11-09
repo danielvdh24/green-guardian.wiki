@@ -53,7 +53,7 @@ Here are some additional details about the project, including constraints and as
 - Git workflows not followed correctly.
 - Poor team communication, with regard to cohesion and responding in a timely manner.
 
-### Tools Used :tools: 
+### Tools Used :toolbox:
 - Trello - a project management tool to track work progress.
 - Discord - a social platform used to communicate and share media.
 - Google Drive - a document sharing tool to collaborate on project material.
