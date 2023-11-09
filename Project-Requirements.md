@@ -126,7 +126,7 @@ Implement user control over comprised plant types. <mark>(~~Sprint 2~~ Sprint 3)
    -  #50 : Determine optimal ranges for each plant type and update system to reflect those values.
   
 
-## Note :notebook: 
+## Note 📓 
 The milestones and requirements listed above will be linked to their respective issues as they are created.
 
 Untracked issues are listed here:
