@@ -1,7 +1,7 @@
 This page contains information about us, the team working on the Green Guardian project, along with our process and methods. 
 
 # Meet the team 👋
-We, the backbone of this project, consist of 6 members who all have diverse backgrounds and skills.
+Our team consist of 6 members who all have diverse backgrounds and skills.
 
 - **Daniel Van Den Heuvel** - As a software engineering student, I like how we’ll be able to solve real-world problems! With this project, I expect to further develop my team communication skills alongside learning about the Arduino.
 - **Kai Rowley** - I am interested in learning languages, logical problem solving and computer systems. I’m hoping to improve my lower level language knowledge and gain better insight into the interaction between hardware and software from this project!
@@ -10,17 +10,17 @@ We, the backbone of this project, consist of 6 members who all have diverse back
 - **Danyil Akulich** - I love problem-solving, so one of my pastimes is programming. I am hoping to enjoy building something I haven’t built before. New challenges are always exciting!
 - **Salman Babar** - I like learning the necessary skill sets to build products with little to none barrier to entry, as compared to traditional product development. I am particularly excited about learning to automate SW Development using the concepts of CI and CD!
 
-## Our contact information :telephone: 
+## Our contact information 📞 
 | Name | Email |
 | ----------- | ----------- |
-| Daniel Van Den Heuvel | gusdaniva@student.gu.se |
+| Daniel Van Den Heuvel | vandenheuveldaniel2004@gmail.com |
 | Kai Rowley | gusrowkai@student.gu.se |
 | Markus Warbert | guswarbema@student.gu.se |
 | Vlad Manea | gusmanevl@student.gu.se |
 | Danyil Akulich | gusakuda@student.gu.se |
 | Salman Babar | gussalhaf@student.gu.se |
 
-# Communication and Organization :books: 
+# Communication and Organization 📖 
 Effective communication and organization are key components of any successful project. To ensure the smooth running of our project, we have established a communication plan and process management system that will guide our interactions as a team:
 
 ## Communication Frequency
@@ -38,7 +38,7 @@ Effective communication and organization are key components of any successful pr
 - We keep a record of all our meetings on a [spreadsheet](https://docs.google.com/spreadsheets/d/1sP_ruZKWVxEe5piY_nzPu0WF_t4fQB2mHlpZoJJzP-I/edit?usp=sharing), which serves to briefly outline the purpose of the meeting and provide clarity on the outcomes.
 - Other decisions will be made by majority voting.
 
-# Team Communication :iphone: 
+# Team Communication 📱 
 To ensure effective communication among team members, we will establish clear guidelines and protocols for communication. 
 
 ## Grade
