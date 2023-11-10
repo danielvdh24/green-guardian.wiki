@@ -3,7 +3,7 @@ This page contains information about us, the team working on the Green Guardian 
 # Meet the team 👋
 Our team consist of 6 members who all have diverse backgrounds and skills.
 
-- **Daniel Van Den Heuvel** - As a software engineering student, I like how we’ll be able to solve real-world problems! With this project, I expect to further develop my team communication skills alongside learning about the Arduino.
+- **Daniel Van Den Heuvel** - As a software engineering student, I like how we’ll be able to solve real-world problems. With this project, I expect to further develop my team communication skills alongside learning about the Arduino.
 - **Kai Rowley** - I am interested in learning languages, logical problem solving and computer systems. I’m hoping to improve my lower level language knowledge and gain better insight into the interaction between hardware and software from this project!
 - **Markus Warbert** - I enjoy the creativity that software engineers have when developing software! I am expecting to improve my knowledge and understanding of C++ and learn more about working together from this project.
 - **Vlad Manea** - I find logic based problem solving to be enjoyable. I also like the creativity that comes with making new things. I expect that this project will help me outside of University.
@@ -37,17 +37,6 @@ Effective communication and organization are key components of any successful pr
 - Issues with certain tasks will lead to the reassignment of the task to another group member, with a description on why the original group member was not able to resolve the problem.
 - We keep a record of all our meetings on a [spreadsheet](https://docs.google.com/spreadsheets/d/1sP_ruZKWVxEe5piY_nzPu0WF_t4fQB2mHlpZoJJzP-I/edit?usp=sharing), which serves to briefly outline the purpose of the meeting and provide clarity on the outcomes.
 - Other decisions will be made by majority voting.
-
-# Team Communication 📱 
-To ensure effective communication among team members, we will establish clear guidelines and protocols for communication. 
-
-## Grade
-As this project is derived from our university course, we are expected to have a grade ambition, and as a group, we have agreed to aim for a grade of 4 out of 5. We want to pass the course at a steady rate to ensure the learning outcomes of this course. A grade of 5 may put pressure on most of the group members to overwork themselves just to reach an academic grading. We will prioritize learning as well as the quality of the project’s outcome.
-
-## Team Conflict
-We expect each group member to have their own initiative and personal responsibility whilst working with the team, making sure they complete their tasks on time, and asking for help when needed.
-In the face of conflict, we will prioritize mitigating the problem. However, teaching assistants/course supervisors will be contacted if the situation does not settle down.
-Discrimination, however, will not be tolerated and teaching assistants will be contacted immediately.
 
 ---
 Enough of us and strict rules? Head back to the [home page](home) for additional information!
